@@ -1,0 +1,11 @@
+[package]
+name = "eios-firmware"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+uefi = { version = "0.32", features = ["panic_handler"] }
+
+[[bin]]
+name = "eios_firmware"
+path = "src/main.rs"

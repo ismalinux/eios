@@ -1,0 +1,8 @@
+[package]
+name = "eios-shell"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "eios_shell"
+path = "src/main.rs"
